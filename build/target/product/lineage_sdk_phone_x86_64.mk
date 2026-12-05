@@ -39,3 +39,6 @@ PRODUCT_SDK_ADDON_COPY_FILES += \
     device/generic/goldfish/data/etc/advancedFeatures.ini:images/x86_64/advancedFeatures.ini \
     device/generic/goldfish/data/etc/encryptionkey.img:images/x86_64/encryptionkey.img \
     $(EMULATOR_KERNEL_FILE):images/x86_64/kernel-ranchu
+
+# UnknownOS: preinstalled Tor Browser
+$(call inherit-product-if-exists, vendor/unknown/tor/tor_x86_64.mk)
