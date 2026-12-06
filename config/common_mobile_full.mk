@@ -15,9 +15,9 @@ PRODUCT_PACKAGES += \
     Seedvault \
     Twelve
 
+# UnknownOS: U Cam (vendor/unknown/ucam) replaces Aperture
 ifneq ($(PRODUCT_NO_CAMERA),true)
-PRODUCT_PACKAGES += \
-    Aperture
+$(call inherit-product-if-exists, vendor/unknown/ucam/ucam.mk)
 endif
 
 ifneq ($(TARGET_EXCLUDES_AUDIOFX),true)
