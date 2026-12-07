@@ -12,8 +12,7 @@ PRODUCT_PACKAGES += \
     Etar \
     Profiles \
     Recorder \
-    Seedvault \
-    Twelve
+    Seedvault
 
 # UnknownOS: U Cam (vendor/unknown/ucam) replaces Aperture
 ifneq ($(PRODUCT_NO_CAMERA),true)
