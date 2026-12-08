@@ -32,4 +32,11 @@
 
     <!-- Whether vibrate icon is shown in the status bar by default. -->
     <integer name="def_statusBarVibrateIconEnabled">1</integer>
+
+    <!-- UnknownOS: our own lock screen and battery sounds (vendor/unknown/sounds) -->
+    <string name="def_lock_sound" translatable="false">/product/media/audio/ui/UnknownLock.ogg</string>
+    <string name="def_unlock_sound" translatable="false">/product/media/audio/ui/UnknownUnlock.ogg</string>
+    <string name="def_low_battery_sound" translatable="false">/product/media/audio/ui/UnknownLowBattery.ogg</string>
+    <string name="def_charging_started_sound" translatable="false">/product/media/audio/ui/UnknownCharging.ogg</string>
+    <string name="def_wireless_charging_started_sound" translatable="false">/product/media/audio/ui/UnknownCharging.ogg</string>
 </resources>
