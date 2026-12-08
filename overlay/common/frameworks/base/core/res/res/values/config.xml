@@ -188,4 +188,8 @@
     <string-array name="theming_defaults" translatable="false">
         <item>*|VIBRANT|#39ff14</item>
     </string-array>
+
+    <!-- UnknownOS: small lock screen clock by default, so it does not cover the
+         UnknownOS wordmark on the default wallpaper. 0 = small, 1 = dynamic (large). -->
+    <integer name="config_doublelineClockDefault">0</integer>
 </resources>
