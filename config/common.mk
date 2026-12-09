@@ -69,10 +69,9 @@ PRODUCT_ARTIFACT_PATH_REQUIREMENT_ALLOWED_LIST += \
     system/bin/backuptool_ab.functions \
     system/bin/backuptool_postinstall.sh
 
-ifneq ($(TARGET_BUILD_VARIANT),user)
-PRODUCT_PRODUCT_PROPERTIES += \
-    ro.ota.allow_downgrade=true
-endif
+# UnknownOS: no ro.ota.allow_downgrade. Install local update refuses an older
+# build, so nobody downgrades by mistake (older data or Pixel firmware can break
+# the phone). Recovery (adb sideload) still asks before it installs an older zip.
 endif
 
 # Lineage-specific broadcast actions whitelist
