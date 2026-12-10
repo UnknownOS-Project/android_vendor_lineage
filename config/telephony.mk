@@ -18,7 +18,7 @@ PRODUCT_PACKAGES += \
 
 # Default ringtone
 PRODUCT_PRODUCT_PROPERTIES += \
-    ro.config.ringtone=UnknownTerminal.ogg
+    ro.config.ringtone=UnknownUplink.ogg
 
 # Tethering - allow without requiring a provisioning app
 # (for devices that check this)
