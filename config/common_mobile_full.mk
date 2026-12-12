@@ -19,6 +19,9 @@ ifneq ($(PRODUCT_NO_CAMERA),true)
 $(call inherit-product-if-exists, vendor/unknown/ucam/ucam.mk)
 endif
 
+# UnknownOS: U plugins, installs .u files
+$(call inherit-product, vendor/unknown/plugins/plugins.mk)
+
 # UnknownOS: preinstalled Tor Browser on the Pixel 8 (arm64)
 ifneq (,$(filter lineage_shiba,$(TARGET_PRODUCT)))
 $(call inherit-product-if-exists, vendor/unknown/tor/tor_arm64.mk)
